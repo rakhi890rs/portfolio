@@ -31,6 +31,8 @@ const Navbar = () => {
     };
 
     window.addEventListener("scroll", handleScroll);
+    handleScroll();
+
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -41,32 +43,38 @@ const Navbar = () => {
 
   return (
     <nav className="fixed top-0 left-0 w-full z-50 bg-black/40 backdrop-blur-lg border-b border-gray-800 text-white">
-      
-      {/* NAVBAR CONTAINER */}
       <div className="flex justify-between items-center px-6 md:px-20 py-4">
-
         {/* LOGO */}
         <h1 className="text-xl font-bold tracking-wide">
           Rakhi<span className="text-purple-500">.</span>
         </h1>
 
         {/* DESKTOP MENU */}
-        <ul className="hidden md:flex gap-8 text-sm font-medium">
+        <ul className="hidden md:flex gap-8 text-sm font-medium items-center">
           {navItems.map((item) => (
             <li key={item} className={linkClass(item)}>
               <a href={`#${item}`} className="relative group">
                 {item.charAt(0).toUpperCase() + item.slice(1)}
 
-                {/* Hover underline */}
                 <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-purple-500 transition-all duration-300 group-hover:w-full"></span>
 
-                {/* Active underline */}
                 {active === item && (
                   <span className="absolute left-0 -bottom-1 w-full h-[2px] bg-purple-500"></span>
                 )}
               </a>
             </li>
           ))}
+
+          {/* CV DOWNLOAD */}
+          <li>
+            <a
+              href="/resume.pdf"
+              download="Rakhi_Singh_Resume.pdf"
+              className="text-gray-400 hover:text-white transition duration-300"
+            >
+              CV
+            </a>
+          </li>
         </ul>
 
         {/* BUTTON */}
@@ -113,6 +121,16 @@ const Navbar = () => {
               {item.charAt(0).toUpperCase() + item.slice(1)}
             </a>
           ))}
+
+          {/* MOBILE CV DOWNLOAD */}
+          <a
+            href="/resume.pdf"
+            download="Rakhi_Singh_Resume.pdf"
+            onClick={() => setMenuOpen(false)}
+            className="text-gray-300 hover:text-white transition"
+          >
+            CV
+          </a>
         </motion.div>
       )}
     </nav>

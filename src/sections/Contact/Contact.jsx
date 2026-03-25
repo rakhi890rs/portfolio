@@ -18,7 +18,7 @@ const contactItems = [
   {
     icon: <FaGithub />,
     label: "GitHub",
-    value: "github.com/rakhisingh",
+    value: "https://github.com/rakhi890rs",
     link: "https://github.com/rakhisingh",
   },
   {
