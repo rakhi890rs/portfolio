@@ -65,16 +65,7 @@ const Navbar = () => {
             </li>
           ))}
 
-          {/* CV DOWNLOAD */}
-          <li>
-            <a
-              href="/resume.pdf"
-              download="Rakhi_Singh_Resume.pdf"
-              className="text-gray-400 hover:text-white transition duration-300"
-            >
-              CV
-            </a>
-          </li>
+          
         </ul>
 
         {/* BUTTON */}

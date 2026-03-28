@@ -3,3 +3,27 @@
 html {
   scroll-behavior: smooth;
 }
+
+/* ✨ sparkle fade (for moving stars) */
+@keyframes sparkleFade {
+  0% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.8) rotate(90deg);
+  }
+}
+
+/* 💥 click burst animation */
+@keyframes burstFade {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+}

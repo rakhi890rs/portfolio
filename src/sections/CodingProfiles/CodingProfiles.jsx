@@ -21,19 +21,12 @@ const profiles = [
   {
     name: "HackerRank",
     username: "rakhisingh",
-    link: "#",
+    link: "https://www.hackerrank.com/profile/rakhisingh876_c1",
     stats: "4-Star Rating | Python Silver Badge",
     extra: "Problem solving and Python practice",
     icon: "🏆",
   },
-  {
-    name: "Kaggle",
-    username: "rakhisingh",
-    link: "#",
-    stats: "ML Practice & Datasets",
-    extra: "Learning data analysis and ML workflows",
-    icon: "📊",
-  },
+
 ];
 
 const CodingProfiles = () => {

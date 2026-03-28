@@ -9,20 +9,25 @@ import Achievements from "./sections/Achievements/Achievements";
 import Certifications from "./sections/Certifications/Certifications";
 import CodingProfiles from "./sections/CodingProfiles/CodingProfiles";
 import Contact from "./sections/Contact/Contact";
-
+import CursorGlow from "./components/CursorGlow";
+import Training from "./sections/Training/Training";
 function App() {
   return (
-    <MainLayout>
-      <Hero />
-      <About />
-      <Skills />
-      <Projects />
-      <Education />
-      <Achievements />
-      <Certifications />
-      <CodingProfiles />
-      <Contact />
-    </MainLayout>
+    <>
+      {/* <CursorGlow /> */}
+      <MainLayout>
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Education />
+        <Training />
+        <Achievements />
+        <Certifications />
+        <CodingProfiles />
+        <Contact />
+      </MainLayout>
+    </>
   );
 }
 
